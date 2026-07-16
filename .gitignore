@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+*.keras
+*.h5
+*.hdf5
+
+# Dataset
+Vehicles/
+
+# Output
+results/
+images/
+
+# VSCode
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
